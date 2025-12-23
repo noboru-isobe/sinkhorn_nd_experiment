@@ -1,0 +1,4 @@
+# Sinkhorn N-dimensional Experiment
+from .data_generation import generate_random_measure_nd
+from .sinkhorn import compute_sinkhorn_divergence
+from .wasserstein import compute_exact_wasserstein2_squared, blurred_wasserstein2_squared

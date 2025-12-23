@@ -1,0 +1,24 @@
+[project]
+name = "sinkhorn-nd-experiment"
+version = "0.1.0"
+description = "Sinkhorn divergence vs Blurred Wasserstein distance experiment in 1D/2D/3D"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "geomloss",
+    "pykeops",
+    "pot",
+    "matplotlib",
+    "numpy",
+    "scikit-learn",
+    "tqdm",
+    "pandas",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
